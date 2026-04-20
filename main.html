@@ -1,0 +1,21 @@
+<head>
+    <title>Embed Thing</title>
+</head>
+<body>
+
+<input type="text" id="linkInput" placeholder="Paste embed link here">
+<button onclick="embedLink()">Embed</button>
+
+<div id="embedArea" style="margin-top:20px;"></div>
+
+<script>
+function embedLink() {
+    var link = document.getElementById("linkInput").value;
+
+    document.getElementById("embedArea").innerHTML =
+        '<iframe src="' + link + '" width="560" height="315" frameborder="0" allowfullscreen></iframe>';
+}
+</script>
+
+</body>
+</html>
